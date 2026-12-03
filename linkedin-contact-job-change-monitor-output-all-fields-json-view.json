@@ -1,0 +1,1461 @@
+[
+  {
+    "rowType": "contact_role_change",
+    "eventId": "9298d75ef3456c26912dd991bf79d765",
+    "trackerKey": "readme-screenshot-v2",
+    "eventType": "UNCHANGED",
+    "confidence": "HIGH",
+    "isConfirmedChange": false,
+    "humanReviewRequired": false,
+    "profileUrl": "https://www.linkedin.com/in/williamhgates/",
+    "publicIdentifier": "williamhgates",
+    "profileId": "ACoAAA8BYqEBCGLg_vT_ca6mMEqkpp9nVffJ3hc",
+    "previousCompany": "Microsoft",
+    "previousCompanyId": "1035",
+    "previousCompanyUrl": "https://www.linkedin.com/company/microsoft/",
+    "previousTitle": "Co-founder",
+    "currentCompany": "Microsoft",
+    "currentCompanyId": "1035",
+    "currentCompanyUrl": "https://www.linkedin.com/company/microsoft/",
+    "currentTitle": "Co-founder",
+    "previousRoles": [
+      {
+        "companyName": "Microsoft",
+        "companyId": "1035",
+        "companyUrl": "https://www.linkedin.com/company/microsoft/",
+        "title": "Co-founder",
+        "startDateReported": {
+          "year": 1975,
+          "month": null
+        },
+        "endDateReported": null
+      },
+      {
+        "companyName": "Breakthrough Energy",
+        "companyId": "19141006",
+        "companyUrl": "https://www.linkedin.com/company/breakthrough-energy/",
+        "title": "Founder",
+        "startDateReported": {
+          "year": 2015,
+          "month": null
+        },
+        "endDateReported": null
+      },
+      {
+        "companyName": "Gates Foundation",
+        "companyId": "8736",
+        "companyUrl": "https://www.linkedin.com/company/gates-foundation/",
+        "title": "Co-chair",
+        "startDateReported": {
+          "year": 2000,
+          "month": null
+        },
+        "endDateReported": null
+      }
+    ],
+    "currentRoles": [
+      {
+        "companyName": "Microsoft",
+        "companyId": "1035",
+        "companyUrl": "https://www.linkedin.com/company/microsoft/",
+        "title": "Co-founder",
+        "startDateReported": {
+          "year": 1975,
+          "month": null
+        },
+        "endDateReported": null
+      },
+      {
+        "companyName": "Breakthrough Energy",
+        "companyId": "19141006",
+        "companyUrl": "https://www.linkedin.com/company/breakthrough-energy/",
+        "title": "Founder",
+        "startDateReported": {
+          "year": 2015,
+          "month": null
+        },
+        "endDateReported": null
+      },
+      {
+        "companyName": "Gates Foundation",
+        "companyId": "8736",
+        "companyUrl": "https://www.linkedin.com/company/gates-foundation/",
+        "title": "Co-chair",
+        "startDateReported": {
+          "year": 2000,
+          "month": null
+        },
+        "endDateReported": null
+      }
+    ],
+    "currentHeadline": "Chair, Gates Foundation and Founder, Breakthrough Energy",
+    "profileReportedRoleStart": {
+      "year": 1975,
+      "month": null
+    },
+    "reportedEndDate": null,
+    "observedBetweenStart": "2026-12-03T14:53:34.789Z",
+    "observedBetweenEnd": "2026-12-03T14:54:10.948Z",
+    "detectedAt": "2026-12-03T14:54:10.948Z",
+    "previousCheckAt": "2026-12-03T14:53:34.789Z",
+    "evidence": [
+      "current_role_set_unchanged"
+    ],
+    "statusReason": "no_change",
+    "dataCompleteness": "sufficient",
+    "charged": true,
+    "provider": "harvestapi"
+  },
+  {
+    "rowType": "contact_role_change",
+    "eventId": "6399cb6ae594be35c03d05ddef45deea",
+    "trackerKey": "readme-screenshot-v2",
+    "eventType": "UNCHANGED",
+    "confidence": "HIGH",
+    "isConfirmedChange": false,
+    "humanReviewRequired": false,
+    "profileUrl": "https://www.linkedin.com/in/sundarpichai/",
+    "publicIdentifier": "sundarpichai",
+    "profileId": "ACoAAE6FVtYBAW4bP82g1IhIHxzu_1J010WU3CQ",
+    "previousCompany": "Google",
+    "previousCompanyId": "1441",
+    "previousCompanyUrl": "https://www.linkedin.com/company/google/",
+    "previousTitle": "CEO",
+    "currentCompany": "Google",
+    "currentCompanyId": "1441",
+    "currentCompanyUrl": "https://www.linkedin.com/company/google/",
+    "currentTitle": "CEO",
+    "previousRoles": [
+      {
+        "companyName": "Google",
+        "companyId": "1441",
+        "companyUrl": "https://www.linkedin.com/company/google/",
+        "title": "CEO",
+        "startDateReported": {
+          "year": 2015,
+          "month": null
+        },
+        "endDateReported": null
+      }
+    ],
+    "currentRoles": [
+      {
+        "companyName": "Google",
+        "companyId": "1441",
+        "companyUrl": "https://www.linkedin.com/company/google/",
+        "title": "CEO",
+        "startDateReported": {
+          "year": 2015,
+          "month": null
+        },
+        "endDateReported": null
+      }
+    ],
+    "currentHeadline": "CEO at Google",
+    "profileReportedRoleStart": {
+      "year": 2015,
+      "month": null
+    },
+    "reportedEndDate": null,
+    "observedBetweenStart": "2026-12-03T14:53:34.802Z",
+    "observedBetweenEnd": "2026-12-03T14:54:10.960Z",
+    "detectedAt": "2026-12-03T14:54:10.960Z",
+    "previousCheckAt": "2026-12-03T14:53:34.802Z",
+    "evidence": [
+      "current_role_set_unchanged"
+    ],
+    "statusReason": "no_change",
+    "dataCompleteness": "sufficient",
+    "charged": true,
+    "provider": "harvestapi"
+  },
+  {
+    "rowType": "contact_role_change",
+    "eventId": "c45a8d2bcd508a0b8073cfd45a027d8b",
+    "trackerKey": "readme-screenshot-v2",
+    "eventType": "UNCHANGED",
+    "confidence": "HIGH",
+    "isConfirmedChange": false,
+    "humanReviewRequired": false,
+    "profileUrl": "https://www.linkedin.com/in/satyanadella/",
+    "publicIdentifier": "satyanadella",
+    "profileId": "ACoAAAEkwwAB9KEc2TrQgOLEQ-vzRyZeCDyc6DQ",
+    "previousCompany": "Microsoft",
+    "previousCompanyId": "1035",
+    "previousCompanyUrl": "https://www.linkedin.com/company/microsoft/",
+    "previousTitle": "Chairman and CEO",
+    "currentCompany": "Microsoft",
+    "currentCompanyId": "1035",
+    "currentCompanyUrl": "https://www.linkedin.com/company/microsoft/",
+    "currentTitle": "Chairman and CEO",
+    "previousRoles": [
+      {
+        "companyName": "Microsoft",
+        "companyId": "1035",
+        "companyUrl": "https://www.linkedin.com/company/microsoft/",
+        "title": "Chairman and CEO",
+        "startDateReported": {
+          "year": 2014,
+          "month": 2
+        },
+        "endDateReported": null
+      },
+      {
+        "companyName": "University of Chicago",
+        "companyId": "3881",
+        "companyUrl": "https://www.linkedin.com/school/uchicago/",
+        "title": "Member Board Of Trustees",
+        "startDateReported": {
+          "year": 2018,
+          "month": null
+        },
+        "endDateReported": null
+      }
+    ],
+    "currentRoles": [
+      {
+        "companyName": "Microsoft",
+        "companyId": "1035",
+        "companyUrl": "https://www.linkedin.com/company/microsoft/",
+        "title": "Chairman and CEO",
+        "startDateReported": {
+          "year": 2014,
+          "month": 2
+        },
+        "endDateReported": null
+      },
+      {
+        "companyName": "University of Chicago",
+        "companyId": "3881",
+        "companyUrl": "https://www.linkedin.com/school/uchicago/",
+        "title": "Member Board Of Trustees",
+        "startDateReported": {
+          "year": 2018,
+          "month": null
+        },
+        "endDateReported": null
+      }
+    ],
+    "currentHeadline": "Chairman and CEO at Microsoft",
+    "profileReportedRoleStart": {
+      "year": 2014,
+      "month": 2
+    },
+    "reportedEndDate": null,
+    "observedBetweenStart": "2026-12-03T14:53:34.801Z",
+    "observedBetweenEnd": "2026-12-03T14:54:10.959Z",
+    "detectedAt": "2026-12-03T14:54:10.959Z",
+    "previousCheckAt": "2026-12-03T14:53:34.801Z",
+    "evidence": [
+      "current_role_set_unchanged"
+    ],
+    "statusReason": "no_change",
+    "dataCompleteness": "sufficient",
+    "charged": true,
+    "provider": "harvestapi"
+  },
+  {
+    "rowType": "contact_role_change",
+    "eventId": "c8930f1eb36dfea97d2d27fb16a9d559",
+    "trackerKey": "readme-screenshot-v2",
+    "eventType": "UNCHANGED",
+    "confidence": "HIGH",
+    "isConfirmedChange": false,
+    "humanReviewRequired": false,
+    "profileUrl": "https://www.linkedin.com/in/ariannahuffington/",
+    "publicIdentifier": "ariannahuffington",
+    "profileId": "ACoAAAiQnR8Bj7ttPrS-H8IYUsLsAB2iZh1Ka0o",
+    "previousCompany": "Thrive Global",
+    "previousCompanyId": "15080091",
+    "previousCompanyUrl": "https://www.linkedin.com/company/thrive-global/",
+    "previousTitle": "Founder and CEO",
+    "currentCompany": "Thrive Global",
+    "currentCompanyId": "15080091",
+    "currentCompanyUrl": "https://www.linkedin.com/company/thrive-global/",
+    "currentTitle": "Founder and CEO",
+    "previousRoles": [
+      {
+        "companyName": "Thrive Global",
+        "companyId": "15080091",
+        "companyUrl": "https://www.linkedin.com/company/thrive-global/",
+        "title": "Founder and CEO",
+        "startDateReported": {
+          "year": 2016,
+          "month": 9
+        },
+        "endDateReported": null
+      }
+    ],
+    "currentRoles": [
+      {
+        "companyName": "Thrive Global",
+        "companyId": "15080091",
+        "companyUrl": "https://www.linkedin.com/company/thrive-global/",
+        "title": "Founder and CEO",
+        "startDateReported": {
+          "year": 2016,
+          "month": 9
+        },
+        "endDateReported": null
+      }
+    ],
+    "currentHeadline": "Founder and CEO at Thrive Global | Passionate about Health and AI",
+    "profileReportedRoleStart": {
+      "year": 2016,
+      "month": 9
+    },
+    "reportedEndDate": null,
+    "observedBetweenStart": "2026-12-03T14:53:36.753Z",
+    "observedBetweenEnd": "2026-12-03T14:54:12.450Z",
+    "detectedAt": "2026-12-03T14:54:12.450Z",
+    "previousCheckAt": "2026-12-03T14:53:36.753Z",
+    "evidence": [
+      "current_role_set_unchanged"
+    ],
+    "statusReason": "no_change",
+    "dataCompleteness": "sufficient",
+    "charged": true,
+    "provider": "harvestapi"
+  },
+  {
+    "rowType": "contact_role_change",
+    "eventId": "f0d459ab7c82f5ca39b51870c43ba118",
+    "trackerKey": "readme-screenshot-v2",
+    "eventType": "UNCHANGED",
+    "confidence": "HIGH",
+    "isConfirmedChange": false,
+    "humanReviewRequired": false,
+    "profileUrl": "https://www.linkedin.com/in/rbranson/",
+    "publicIdentifier": "rbranson",
+    "profileId": "ACoAAAwp1RMBxG26M3Qkhm4klqLNr1bIplo6GhY",
+    "previousCompany": "Virgin Group",
+    "previousCompanyId": "8028",
+    "previousCompanyUrl": "https://www.linkedin.com/company/virgin/",
+    "previousTitle": "Founder",
+    "currentCompany": "Virgin Group",
+    "currentCompanyId": "8028",
+    "currentCompanyUrl": "https://www.linkedin.com/company/virgin/",
+    "currentTitle": "Founder",
+    "previousRoles": [
+      {
+        "companyName": "Virgin Group",
+        "companyId": "8028",
+        "companyUrl": "https://www.linkedin.com/company/virgin/",
+        "title": "Founder",
+        "startDateReported": {
+          "year": 1968,
+          "month": 1
+        },
+        "endDateReported": null
+      }
+    ],
+    "currentRoles": [
+      {
+        "companyName": "Virgin Group",
+        "companyId": "8028",
+        "companyUrl": "https://www.linkedin.com/company/virgin/",
+        "title": "Founder",
+        "startDateReported": {
+          "year": 1968,
+          "month": 1
+        },
+        "endDateReported": null
+      }
+    ],
+    "currentHeadline": "Founder at Virgin Group",
+    "profileReportedRoleStart": {
+      "year": 1968,
+      "month": 1
+    },
+    "reportedEndDate": null,
+    "observedBetweenStart": "2026-12-03T14:53:36.349Z",
+    "observedBetweenEnd": "2026-12-03T14:54:12.403Z",
+    "detectedAt": "2026-12-03T14:54:12.403Z",
+    "previousCheckAt": "2026-12-03T14:53:36.349Z",
+    "evidence": [
+      "current_role_set_unchanged"
+    ],
+    "statusReason": "no_change",
+    "dataCompleteness": "sufficient",
+    "charged": true,
+    "provider": "harvestapi"
+  },
+  {
+    "rowType": "contact_role_change",
+    "eventId": "2676f4152fb274f73b80c65724517b12",
+    "trackerKey": "readme-screenshot-v2",
+    "eventType": "UNCHANGED",
+    "confidence": "HIGH",
+    "isConfirmedChange": false,
+    "humanReviewRequired": false,
+    "profileUrl": "https://www.linkedin.com/in/adammgrant/",
+    "publicIdentifier": "adammgrant",
+    "profileId": "ACoAAAQglKkB6T3kzNMNB3hWpxGVWJbLYXNBM_I",
+    "previousCompany": "Penguin Publishing Group",
+    "previousCompanyId": "165428",
+    "previousCompanyUrl": "https://www.linkedin.com/company/penguin-group-usa/",
+    "previousTitle": "Author: VIBE, THINK AGAIN, HIDDEN POTENTIAL, GIVE AND TAKE, ORIGINALS, OPTION B",
+    "currentCompany": "Penguin Publishing Group",
+    "currentCompanyId": "165428",
+    "currentCompanyUrl": "https://www.linkedin.com/company/penguin-group-usa/",
+    "currentTitle": "Author: VIBE, THINK AGAIN, HIDDEN POTENTIAL, GIVE AND TAKE, ORIGINALS, OPTION B",
+    "previousRoles": [
+      {
+        "companyName": "Penguin Publishing Group",
+        "companyId": "165428",
+        "companyUrl": "https://www.linkedin.com/company/penguin-group-usa/",
+        "title": "Author: VIBE, THINK AGAIN, HIDDEN POTENTIAL, GIVE AND TAKE, ORIGINALS, OPTION B",
+        "startDateReported": {
+          "year": 2013,
+          "month": 4
+        },
+        "endDateReported": null
+      },
+      {
+        "companyName": "Washington Speakers Bureau",
+        "companyId": "31587",
+        "companyUrl": "https://www.linkedin.com/company/thewsbexperience/",
+        "title": "Keynote Speaker",
+        "startDateReported": {
+          "year": 2013,
+          "month": 1
+        },
+        "endDateReported": null
+      },
+      {
+        "companyName": "The New York Times",
+        "companyId": "4236",
+        "companyUrl": "https://www.linkedin.com/company/the-new-york-times/",
+        "title": "Contributing Op-Ed Writer",
+        "startDateReported": {
+          "year": 2015,
+          "month": 3
+        },
+        "endDateReported": null
+      },
+      {
+        "companyName": "The Wharton School",
+        "companyId": "5290",
+        "companyUrl": "https://www.linkedin.com/school/the-wharton-school/",
+        "title": "The Saul P. Steinberg Professor of Management and Psychology",
+        "startDateReported": {
+          "year": 2013,
+          "month": 7
+        },
+        "endDateReported": null
+      }
+    ],
+    "currentRoles": [
+      {
+        "companyName": "Penguin Publishing Group",
+        "companyId": "165428",
+        "companyUrl": "https://www.linkedin.com/company/penguin-group-usa/",
+        "title": "Author: VIBE, THINK AGAIN, HIDDEN POTENTIAL, GIVE AND TAKE, ORIGINALS, OPTION B",
+        "startDateReported": {
+          "year": 2013,
+          "month": 4
+        },
+        "endDateReported": null
+      },
+      {
+        "companyName": "Washington Speakers Bureau",
+        "companyId": "31587",
+        "companyUrl": "https://www.linkedin.com/company/thewsbexperience/",
+        "title": "Keynote Speaker",
+        "startDateReported": {
+          "year": 2013,
+          "month": 1
+        },
+        "endDateReported": null
+      },
+      {
+        "companyName": "The New York Times",
+        "companyId": "4236",
+        "companyUrl": "https://www.linkedin.com/company/the-new-york-times/",
+        "title": "Contributing Op-Ed Writer",
+        "startDateReported": {
+          "year": 2015,
+          "month": 3
+        },
+        "endDateReported": null
+      },
+      {
+        "companyName": "The Wharton School",
+        "companyId": "5290",
+        "companyUrl": "https://www.linkedin.com/school/the-wharton-school/",
+        "title": "The Saul P. Steinberg Professor of Management and Psychology",
+        "startDateReported": {
+          "year": 2013,
+          "month": 7
+        },
+        "endDateReported": null
+      }
+    ],
+    "currentHeadline": "Organizational psychologist at Wharton, #1 NYT bestselling author of THINK AGAIN, host of the TED podcast Re:Thinking",
+    "profileReportedRoleStart": {
+      "year": 2013,
+      "month": 4
+    },
+    "reportedEndDate": null,
+    "observedBetweenStart": "2026-12-03T14:53:37.483Z",
+    "observedBetweenEnd": "2026-12-03T14:54:13.318Z",
+    "detectedAt": "2026-12-03T14:54:13.318Z",
+    "previousCheckAt": "2026-12-03T14:53:37.483Z",
+    "evidence": [
+      "current_role_set_unchanged"
+    ],
+    "statusReason": "no_change",
+    "dataCompleteness": "sufficient",
+    "charged": true,
+    "provider": "harvestapi"
+  },
+  {
+    "rowType": "contact_role_change",
+    "eventId": "454f72a238322c620303a97592091907",
+    "trackerKey": "readme-screenshot-v2",
+    "eventType": "UNCHANGED",
+    "confidence": "HIGH",
+    "isConfirmedChange": false,
+    "humanReviewRequired": false,
+    "profileUrl": "https://www.linkedin.com/in/melindagates/",
+    "publicIdentifier": "melindagates",
+    "profileId": "ACoAACP3Z8sBD-VB2ez3ArHe2-9lHoPwTaCGV1c",
+    "previousCompany": "Pivotal",
+    "previousCompanyId": "19082324",
+    "previousCompanyUrl": "https://www.linkedin.com/company/pivotaldotcom/",
+    "previousTitle": "Founder",
+    "currentCompany": "Pivotal",
+    "currentCompanyId": "19082324",
+    "currentCompanyUrl": "https://www.linkedin.com/company/pivotaldotcom/",
+    "currentTitle": "Founder",
+    "previousRoles": [
+      {
+        "companyName": "Pivotal",
+        "companyId": "19082324",
+        "companyUrl": "https://www.linkedin.com/company/pivotaldotcom/",
+        "title": "Founder",
+        "startDateReported": {
+          "year": 2015,
+          "month": null
+        },
+        "endDateReported": null
+      }
+    ],
+    "currentRoles": [
+      {
+        "companyName": "Pivotal",
+        "companyId": "19082324",
+        "companyUrl": "https://www.linkedin.com/company/pivotaldotcom/",
+        "title": "Founder",
+        "startDateReported": {
+          "year": 2015,
+          "month": null
+        },
+        "endDateReported": null
+      }
+    ],
+    "currentHeadline": "Founder of Pivotal. Co-founder of the Gates Foundation. Author of The Moment of Lift & The Next Day.",
+    "profileReportedRoleStart": {
+      "year": 2015,
+      "month": null
+    },
+    "reportedEndDate": null,
+    "observedBetweenStart": "2026-12-03T14:53:37.758Z",
+    "observedBetweenEnd": "2026-12-03T14:54:13.367Z",
+    "detectedAt": "2026-12-03T14:54:13.367Z",
+    "previousCheckAt": "2026-12-03T14:53:37.758Z",
+    "evidence": [
+      "current_role_set_unchanged"
+    ],
+    "statusReason": "no_change",
+    "dataCompleteness": "sufficient",
+    "charged": true,
+    "provider": "harvestapi"
+  },
+  {
+    "rowType": "contact_role_change",
+    "eventId": "451b6fbe48a0055e2c87078c7830e17e",
+    "trackerKey": "readme-screenshot-v2",
+    "eventType": "UNCHANGED",
+    "confidence": "HIGH",
+    "isConfirmedChange": false,
+    "humanReviewRequired": false,
+    "profileUrl": "https://www.linkedin.com/in/jeffweiner08/",
+    "publicIdentifier": "jeffweiner08",
+    "profileId": "ACoAAAFUu6sBhlQbcvAS0GdcPE344dA3vwutzVM",
+    "previousCompany": "Next Play Ventures",
+    "previousCompanyId": "34749860",
+    "previousCompanyUrl": "https://www.linkedin.com/company/next-play-ventures/",
+    "previousTitle": "Founding Partner",
+    "currentCompany": "Next Play Ventures",
+    "currentCompanyId": "34749860",
+    "currentCompanyUrl": "https://www.linkedin.com/company/next-play-ventures/",
+    "currentTitle": "Founding Partner",
+    "previousRoles": [
+      {
+        "companyName": "Next Play Ventures",
+        "companyId": "34749860",
+        "companyUrl": "https://www.linkedin.com/company/next-play-ventures/",
+        "title": "Founding Partner",
+        "startDateReported": {
+          "year": 2020,
+          "month": 7
+        },
+        "endDateReported": null
+      },
+      {
+        "companyName": "Westbound Equity Partners",
+        "companyId": "64633967",
+        "companyUrl": "https://www.linkedin.com/company/westboundequity/",
+        "title": "Founding LP, Investment Committee",
+        "startDateReported": {
+          "year": 2019,
+          "month": 10
+        },
+        "endDateReported": null
+      },
+      {
+        "companyName": "Boys & Girls Clubs of the Peninsula",
+        "companyId": "66930",
+        "companyUrl": "https://www.linkedin.com/company/bgcpeninsula/",
+        "title": "Member, Advisory Board",
+        "startDateReported": {
+          "year": 2011,
+          "month": null
+        },
+        "endDateReported": null
+      },
+      {
+        "companyName": "The Compassion Project",
+        "companyId": null,
+        "companyUrl": "https://www.linkedin.com/search/results/all/?keywords=The+Compassion+Project",
+        "title": "Co-Founder",
+        "startDateReported": {
+          "year": 2017,
+          "month": 9
+        },
+        "endDateReported": null
+      }
+    ],
+    "currentRoles": [
+      {
+        "companyName": "Next Play Ventures",
+        "companyId": "34749860",
+        "companyUrl": "https://www.linkedin.com/company/next-play-ventures/",
+        "title": "Founding Partner",
+        "startDateReported": {
+          "year": 2020,
+          "month": 7
+        },
+        "endDateReported": null
+      },
+      {
+        "companyName": "Westbound Equity Partners",
+        "companyId": "64633967",
+        "companyUrl": "https://www.linkedin.com/company/westboundequity/",
+        "title": "Founding LP, Investment Committee",
+        "startDateReported": {
+          "year": 2019,
+          "month": 10
+        },
+        "endDateReported": null
+      },
+      {
+        "companyName": "Boys & Girls Clubs of the Peninsula",
+        "companyId": "66930",
+        "companyUrl": "https://www.linkedin.com/company/bgcpeninsula/",
+        "title": "Member, Advisory Board",
+        "startDateReported": {
+          "year": 2011,
+          "month": null
+        },
+        "endDateReported": null
+      },
+      {
+        "companyName": "The Compassion Project",
+        "companyId": null,
+        "companyUrl": "https://www.linkedin.com/search/results/all/?keywords=The+Compassion+Project",
+        "title": "Co-Founder",
+        "startDateReported": {
+          "year": 2017,
+          "month": 9
+        },
+        "endDateReported": null
+      }
+    ],
+    "currentHeadline": "Founding Partner Next Play Ventures; Former CEO / Executive Chairman at LinkedIn",
+    "profileReportedRoleStart": {
+      "year": 2020,
+      "month": 7
+    },
+    "reportedEndDate": null,
+    "observedBetweenStart": "2026-12-03T14:53:35.626Z",
+    "observedBetweenEnd": "2026-12-03T14:54:12.144Z",
+    "detectedAt": "2026-12-03T14:54:12.144Z",
+    "previousCheckAt": "2026-12-03T14:53:35.626Z",
+    "evidence": [
+      "current_role_set_unchanged"
+    ],
+    "statusReason": "no_change",
+    "dataCompleteness": "sufficient",
+    "charged": true,
+    "provider": "harvestapi"
+  },
+  {
+    "rowType": "contact_role_change",
+    "eventId": "f528ea41e050bb23772ecda623b4e636",
+    "trackerKey": "readme-screenshot-v2",
+    "eventType": "UNCHANGED",
+    "confidence": "HIGH",
+    "isConfirmedChange": false,
+    "humanReviewRequired": false,
+    "profileUrl": "https://www.linkedin.com/in/brianchesky/",
+    "publicIdentifier": "brianchesky",
+    "profileId": "ACoAAADMIswBYg8PMvGHjU-D4ToY6UdB3J7Mf3k",
+    "previousCompany": "Airbnb",
+    "previousCompanyId": "309694",
+    "previousCompanyUrl": "https://www.linkedin.com/company/airbnb/",
+    "previousTitle": "Co-founder & CEO",
+    "currentCompany": "Airbnb",
+    "currentCompanyId": "309694",
+    "currentCompanyUrl": "https://www.linkedin.com/company/airbnb/",
+    "currentTitle": "Co-founder & CEO",
+    "previousRoles": [
+      {
+        "companyName": "Airbnb",
+        "companyId": "309694",
+        "companyUrl": "https://www.linkedin.com/company/airbnb/",
+        "title": "Co-founder & CEO",
+        "startDateReported": {
+          "year": 2007,
+          "month": 10
+        },
+        "endDateReported": null
+      }
+    ],
+    "currentRoles": [
+      {
+        "companyName": "Airbnb",
+        "companyId": "309694",
+        "companyUrl": "https://www.linkedin.com/company/airbnb/",
+        "title": "Co-founder & CEO",
+        "startDateReported": {
+          "year": 2007,
+          "month": 10
+        },
+        "endDateReported": null
+      }
+    ],
+    "currentHeadline": "Co-founder, CEO @ Airbnb",
+    "profileReportedRoleStart": {
+      "year": 2007,
+      "month": 10
+    },
+    "reportedEndDate": null,
+    "observedBetweenStart": "2026-12-03T14:53:37.812Z",
+    "observedBetweenEnd": "2026-12-03T14:54:14.567Z",
+    "detectedAt": "2026-12-03T14:54:14.567Z",
+    "previousCheckAt": "2026-12-03T14:53:37.812Z",
+    "evidence": [
+      "current_role_set_unchanged"
+    ],
+    "statusReason": "no_change",
+    "dataCompleteness": "sufficient",
+    "charged": true,
+    "provider": "harvestapi"
+  },
+  {
+    "rowType": "contact_role_change",
+    "eventId": "d1a75585b674cc9f9d2c5b1f7077b1ec",
+    "trackerKey": "readme-screenshot-v2",
+    "eventType": "UNCHANGED",
+    "confidence": "HIGH",
+    "isConfirmedChange": false,
+    "humanReviewRequired": false,
+    "profileUrl": "https://www.linkedin.com/in/drewhouston/",
+    "publicIdentifier": "drewhouston",
+    "profileId": "ACoAAAAHxlYBlX5XtoGp6D4Z2MNahrRJxPbf-FE",
+    "previousCompany": "Meta",
+    "previousCompanyId": "10667",
+    "previousCompanyUrl": "https://www.linkedin.com/company/meta/",
+    "previousTitle": "Board of Directors",
+    "currentCompany": "Meta",
+    "currentCompanyId": "10667",
+    "currentCompanyUrl": "https://www.linkedin.com/company/meta/",
+    "currentTitle": "Board of Directors",
+    "previousRoles": [
+      {
+        "companyName": "Meta",
+        "companyId": "10667",
+        "companyUrl": "https://www.linkedin.com/company/meta/",
+        "title": "Board of Directors",
+        "startDateReported": {
+          "year": 2020,
+          "month": 2
+        },
+        "endDateReported": null
+      },
+      {
+        "companyName": "Dropbox",
+        "companyId": "167251",
+        "companyUrl": "https://www.linkedin.com/company/dropbox/",
+        "title": "Founder & CEO",
+        "startDateReported": {
+          "year": 2007,
+          "month": 1
+        },
+        "endDateReported": null
+      }
+    ],
+    "currentRoles": [
+      {
+        "companyName": "Meta",
+        "companyId": "10667",
+        "companyUrl": "https://www.linkedin.com/company/meta/",
+        "title": "Board of Directors",
+        "startDateReported": {
+          "year": 2020,
+          "month": 2
+        },
+        "endDateReported": null
+      },
+      {
+        "companyName": "Dropbox",
+        "companyId": "167251",
+        "companyUrl": "https://www.linkedin.com/company/dropbox/",
+        "title": "Founder & CEO",
+        "startDateReported": {
+          "year": 2007,
+          "month": 1
+        },
+        "endDateReported": null
+      }
+    ],
+    "currentHeadline": "CEO, Dropbox",
+    "profileReportedRoleStart": {
+      "year": 2020,
+      "month": 2
+    },
+    "reportedEndDate": null,
+    "observedBetweenStart": "2026-12-03T14:53:38.635Z",
+    "observedBetweenEnd": "2026-12-03T14:54:14.834Z",
+    "detectedAt": "2026-12-03T14:54:14.834Z",
+    "previousCheckAt": "2026-12-03T14:53:38.635Z",
+    "evidence": [
+      "current_role_set_unchanged"
+    ],
+    "statusReason": "no_change",
+    "dataCompleteness": "sufficient",
+    "charged": true,
+    "provider": "harvestapi"
+  },
+  {
+    "rowType": "contact_role_change",
+    "eventId": "06c2b8815022e17409ebb3b61bbb7000",
+    "trackerKey": "readme-screenshot-v2",
+    "eventType": "UNCHANGED",
+    "confidence": "HIGH",
+    "isConfirmedChange": false,
+    "humanReviewRequired": false,
+    "profileUrl": "https://www.linkedin.com/in/tobiaslutke/",
+    "publicIdentifier": "tobiaslutke",
+    "profileId": "ACoAAAHyuoMB7Db8VoZo4q_I1QQt4wWdsoKI-0g",
+    "previousCompany": "Shopify",
+    "previousCompanyId": "784652",
+    "previousCompanyUrl": "https://www.linkedin.com/company/shopify/",
+    "previousTitle": "CEO",
+    "currentCompany": "Shopify",
+    "currentCompanyId": "784652",
+    "currentCompanyUrl": "https://www.linkedin.com/company/shopify/",
+    "currentTitle": "CEO",
+    "previousRoles": [
+      {
+        "companyName": "Shopify",
+        "companyId": "784652",
+        "companyUrl": "https://www.linkedin.com/company/shopify/",
+        "title": "CEO",
+        "startDateReported": {
+          "year": 2008,
+          "month": 4
+        },
+        "endDateReported": null
+      }
+    ],
+    "currentRoles": [
+      {
+        "companyName": "Shopify",
+        "companyId": "784652",
+        "companyUrl": "https://www.linkedin.com/company/shopify/",
+        "title": "CEO",
+        "startDateReported": {
+          "year": 2008,
+          "month": 4
+        },
+        "endDateReported": null
+      }
+    ],
+    "currentHeadline": "CEO, Shopify",
+    "profileReportedRoleStart": {
+      "year": 2008,
+      "month": 4
+    },
+    "reportedEndDate": null,
+    "observedBetweenStart": "2026-12-03T14:53:39.559Z",
+    "observedBetweenEnd": "2026-12-03T14:54:15.977Z",
+    "detectedAt": "2026-12-03T14:54:15.977Z",
+    "previousCheckAt": "2026-12-03T14:53:39.559Z",
+    "evidence": [
+      "current_role_set_unchanged"
+    ],
+    "statusReason": "no_change",
+    "dataCompleteness": "sufficient",
+    "charged": true,
+    "provider": "harvestapi"
+  },
+  {
+    "rowType": "contact_role_change",
+    "eventId": "be19bf76a1cdca92de13c15e1a1a8bfa",
+    "trackerKey": "readme-screenshot-v2",
+    "eventType": "UNCHANGED",
+    "confidence": "HIGH",
+    "isConfirmedChange": false,
+    "humanReviewRequired": false,
+    "profileUrl": "https://www.linkedin.com/in/dharmesh/",
+    "publicIdentifier": "dharmesh",
+    "profileId": "ACoAAAAKDWUBlFAmXL1HBXFzTLscnoT1eYz66T8",
+    "previousCompany": "Lovable",
+    "previousCompanyId": "101649602",
+    "previousCompanyUrl": "https://www.linkedin.com/company/lovable-dev/",
+    "previousTitle": "Indie Investor",
+    "currentCompany": "Lovable",
+    "currentCompanyId": "101649602",
+    "currentCompanyUrl": "https://www.linkedin.com/company/lovable-dev/",
+    "currentTitle": "Indie Investor",
+    "previousRoles": [
+      {
+        "companyName": "Lovable",
+        "companyId": "101649602",
+        "companyUrl": "https://www.linkedin.com/company/lovable-dev/",
+        "title": "Indie Investor",
+        "startDateReported": {
+          "year": 2025,
+          "month": 6
+        },
+        "endDateReported": null
+      },
+      {
+        "companyName": "Gusto",
+        "companyId": "2499210",
+        "companyUrl": "https://www.linkedin.com/company/gustohq/",
+        "title": "Indie Investor",
+        "startDateReported": {
+          "year": 2013,
+          "month": 2
+        },
+        "endDateReported": null
+      },
+      {
+        "companyName": "HubSpot",
+        "companyId": "68529",
+        "companyUrl": "https://www.linkedin.com/company/hubspot/",
+        "title": "Founder and CTO",
+        "startDateReported": {
+          "year": 2006,
+          "month": 6
+        },
+        "endDateReported": null
+      },
+      {
+        "companyName": "OnStartups.com",
+        "companyId": "8919615",
+        "companyUrl": "https://www.linkedin.com/company/onstartups/",
+        "title": "Founder",
+        "startDateReported": {
+          "year": 2005,
+          "month": 11
+        },
+        "endDateReported": null
+      }
+    ],
+    "currentRoles": [
+      {
+        "companyName": "Lovable",
+        "companyId": "101649602",
+        "companyUrl": "https://www.linkedin.com/company/lovable-dev/",
+        "title": "Indie Investor",
+        "startDateReported": {
+          "year": 2025,
+          "month": 6
+        },
+        "endDateReported": null
+      },
+      {
+        "companyName": "Gusto",
+        "companyId": "2499210",
+        "companyUrl": "https://www.linkedin.com/company/gustohq/",
+        "title": "Indie Investor",
+        "startDateReported": {
+          "year": 2013,
+          "month": 2
+        },
+        "endDateReported": null
+      },
+      {
+        "companyName": "HubSpot",
+        "companyId": "68529",
+        "companyUrl": "https://www.linkedin.com/company/hubspot/",
+        "title": "Founder and CTO",
+        "startDateReported": {
+          "year": 2006,
+          "month": 6
+        },
+        "endDateReported": null
+      },
+      {
+        "companyName": "OnStartups.com",
+        "companyId": "8919615",
+        "companyUrl": "https://www.linkedin.com/company/onstartups/",
+        "title": "Founder",
+        "startDateReported": {
+          "year": 2005,
+          "month": 11
+        },
+        "endDateReported": null
+      }
+    ],
+    "currentHeadline": "Founder and CTO at HubSpot. Helping millions grow better.",
+    "profileReportedRoleStart": {
+      "year": 2025,
+      "month": 6
+    },
+    "reportedEndDate": null,
+    "observedBetweenStart": "2026-12-03T14:53:38.536Z",
+    "observedBetweenEnd": "2026-12-03T14:54:14.712Z",
+    "detectedAt": "2026-12-03T14:54:14.712Z",
+    "previousCheckAt": "2026-12-03T14:53:38.536Z",
+    "evidence": [
+      "current_role_set_unchanged"
+    ],
+    "statusReason": "no_change",
+    "dataCompleteness": "sufficient",
+    "charged": true,
+    "provider": "harvestapi"
+  },
+  {
+    "rowType": "contact_role_change",
+    "eventId": "dcba6734b1e999ec573aec053e3b7161",
+    "trackerKey": "readme-screenshot-v2",
+    "eventType": "UNCHANGED",
+    "confidence": "HIGH",
+    "isConfirmedChange": false,
+    "humanReviewRequired": false,
+    "profileUrl": "https://www.linkedin.com/in/marcbenioff/",
+    "publicIdentifier": "marcbenioff",
+    "profileId": "ACoAAAAAPwEB4ddZ-a_r4ceBpSuhc5nLtH37gi4",
+    "previousCompany": "Salesforce",
+    "previousCompanyId": "3185",
+    "previousCompanyUrl": "https://www.linkedin.com/company/salesforce/",
+    "previousTitle": "Chair & CEO",
+    "currentCompany": "Salesforce",
+    "currentCompanyId": "3185",
+    "currentCompanyUrl": "https://www.linkedin.com/company/salesforce/",
+    "currentTitle": "Chair & CEO",
+    "previousRoles": [
+      {
+        "companyName": "Salesforce",
+        "companyId": "3185",
+        "companyUrl": "https://www.linkedin.com/company/salesforce/",
+        "title": "Chair & CEO",
+        "startDateReported": {
+          "year": 1999,
+          "month": 3
+        },
+        "endDateReported": null
+      }
+    ],
+    "currentRoles": [
+      {
+        "companyName": "Salesforce",
+        "companyId": "3185",
+        "companyUrl": "https://www.linkedin.com/company/salesforce/",
+        "title": "Chair & CEO",
+        "startDateReported": {
+          "year": 1999,
+          "month": 3
+        },
+        "endDateReported": null
+      }
+    ],
+    "currentHeadline": "Chair & CEO at Salesforce",
+    "profileReportedRoleStart": {
+      "year": 1999,
+      "month": 3
+    },
+    "reportedEndDate": null,
+    "observedBetweenStart": "2026-12-03T14:53:39.955Z",
+    "observedBetweenEnd": "2026-12-03T14:54:16.986Z",
+    "detectedAt": "2026-12-03T14:54:16.986Z",
+    "previousCheckAt": "2026-12-03T14:53:39.955Z",
+    "evidence": [
+      "current_role_set_unchanged"
+    ],
+    "statusReason": "no_change",
+    "dataCompleteness": "sufficient",
+    "charged": true,
+    "provider": "harvestapi"
+  },
+  {
+    "rowType": "contact_role_change",
+    "eventId": "4b259c6e39f373bb1b7d0b1aacef2f10",
+    "trackerKey": "readme-screenshot-v2",
+    "eventType": "UNCHANGED",
+    "confidence": "HIGH",
+    "isConfirmedChange": false,
+    "humanReviewRequired": false,
+    "profileUrl": "https://www.linkedin.com/in/jenhsunhuang/",
+    "publicIdentifier": "jenhsunhuang",
+    "profileId": "ACoAABMznFkB_XPgkYHnUl33kIHTWt1DtMAV6Pg",
+    "previousCompany": "NVIDIA",
+    "previousCompanyId": "3608",
+    "previousCompanyUrl": "https://www.linkedin.com/company/nvidia/",
+    "previousTitle": "Founder and CEO",
+    "currentCompany": "NVIDIA",
+    "currentCompanyId": "3608",
+    "currentCompanyUrl": "https://www.linkedin.com/company/nvidia/",
+    "currentTitle": "Founder and CEO",
+    "previousRoles": [
+      {
+        "companyName": "NVIDIA",
+        "companyId": "3608",
+        "companyUrl": "https://www.linkedin.com/company/nvidia/",
+        "title": "Founder and CEO",
+        "startDateReported": {
+          "year": 1993,
+          "month": null
+        },
+        "endDateReported": null
+      }
+    ],
+    "currentRoles": [
+      {
+        "companyName": "NVIDIA",
+        "companyId": "3608",
+        "companyUrl": "https://www.linkedin.com/company/nvidia/",
+        "title": "Founder and CEO",
+        "startDateReported": {
+          "year": 1993,
+          "month": null
+        },
+        "endDateReported": null
+      }
+    ],
+    "currentHeadline": "Founder and CEO, NVIDIA",
+    "profileReportedRoleStart": {
+      "year": 1993,
+      "month": null
+    },
+    "reportedEndDate": null,
+    "observedBetweenStart": "2026-12-03T14:53:39.686Z",
+    "observedBetweenEnd": "2026-12-03T14:54:16.779Z",
+    "detectedAt": "2026-12-03T14:54:16.779Z",
+    "previousCheckAt": "2026-12-03T14:53:39.686Z",
+    "evidence": [
+      "current_role_set_unchanged"
+    ],
+    "statusReason": "no_change",
+    "dataCompleteness": "sufficient",
+    "charged": true,
+    "provider": "harvestapi"
+  },
+  {
+    "rowType": "contact_role_change",
+    "eventId": "b104755201d7d1c3b868d29bdc8e94a2",
+    "trackerKey": "readme-screenshot-v2",
+    "eventType": "UNCHANGED",
+    "confidence": "HIGH",
+    "isConfirmedChange": false,
+    "humanReviewRequired": false,
+    "profileUrl": "https://www.linkedin.com/in/patrickcollison/",
+    "publicIdentifier": "patrickcollison",
+    "profileId": "ACoAAA0Xh1YBjpBQvVGASNO9VqaxjhSzoSPE5a0",
+    "previousCompany": "Stripe",
+    "previousCompanyId": "2135371",
+    "previousCompanyUrl": "https://www.linkedin.com/company/stripe/",
+    "previousTitle": "CEO",
+    "currentCompany": "Stripe",
+    "currentCompanyId": "2135371",
+    "currentCompanyUrl": "https://www.linkedin.com/company/stripe/",
+    "currentTitle": "CEO",
+    "previousRoles": [
+      {
+        "companyName": "Stripe",
+        "companyId": "2135371",
+        "companyUrl": "https://www.linkedin.com/company/stripe/",
+        "title": "CEO",
+        "startDateReported": {
+          "year": 2010,
+          "month": null
+        },
+        "endDateReported": null
+      },
+      {
+        "companyName": "Arc Institute",
+        "companyId": "76635532",
+        "companyUrl": "https://www.linkedin.com/company/arc-institute-org/",
+        "title": "Cofounder",
+        "startDateReported": {
+          "year": 2021,
+          "month": 1
+        },
+        "endDateReported": null
+      }
+    ],
+    "currentRoles": [
+      {
+        "companyName": "Stripe",
+        "companyId": "2135371",
+        "companyUrl": "https://www.linkedin.com/company/stripe/",
+        "title": "CEO",
+        "startDateReported": {
+          "year": 2010,
+          "month": null
+        },
+        "endDateReported": null
+      },
+      {
+        "companyName": "Arc Institute",
+        "companyId": "76635532",
+        "companyUrl": "https://www.linkedin.com/company/arc-institute-org/",
+        "title": "Cofounder",
+        "startDateReported": {
+          "year": 2021,
+          "month": 1
+        },
+        "endDateReported": null
+      }
+    ],
+    "currentHeadline": "Stripe CEO",
+    "profileReportedRoleStart": {
+      "year": 2010,
+      "month": null
+    },
+    "reportedEndDate": null,
+    "observedBetweenStart": "2026-12-03T14:53:38.877Z",
+    "observedBetweenEnd": "2026-12-03T14:54:15.935Z",
+    "detectedAt": "2026-12-03T14:54:15.935Z",
+    "previousCheckAt": "2026-12-03T14:53:38.877Z",
+    "evidence": [
+      "current_role_set_unchanged"
+    ],
+    "statusReason": "no_change",
+    "dataCompleteness": "sufficient",
+    "charged": true,
+    "provider": "harvestapi"
+  },
+  {
+    "rowType": "contact_role_change",
+    "eventId": "b6f7962c4e2f2f8f9a126063437cd2d4",
+    "trackerKey": "readme-screenshot-v2",
+    "eventType": "UNCHANGED",
+    "confidence": "HIGH",
+    "isConfirmedChange": false,
+    "humanReviewRequired": false,
+    "profileUrl": "https://www.linkedin.com/in/bradsmi/",
+    "publicIdentifier": "bradsmi",
+    "profileId": "ACoAAAFqmHMBRvI7O6GyhdtaXPyuHZSa4aQUEnw",
+    "previousCompany": "Microsoft",
+    "previousCompanyId": "1035",
+    "previousCompanyUrl": "https://www.linkedin.com/company/microsoft/",
+    "previousTitle": "President",
+    "currentCompany": "Microsoft",
+    "currentCompanyId": "1035",
+    "currentCompanyUrl": "https://www.linkedin.com/company/microsoft/",
+    "currentTitle": "President",
+    "previousRoles": [
+      {
+        "companyName": "Microsoft",
+        "companyId": "1035",
+        "companyUrl": "https://www.linkedin.com/company/microsoft/",
+        "title": "President",
+        "startDateReported": {
+          "year": 2015,
+          "month": 9
+        },
+        "endDateReported": null
+      },
+      {
+        "companyName": "Netflix",
+        "companyId": "165158",
+        "companyUrl": "https://www.linkedin.com/company/netflix/",
+        "title": "Member of the Board of Directors",
+        "startDateReported": {
+          "year": 2015,
+          "month": 6
+        },
+        "endDateReported": null
+      }
+    ],
+    "currentRoles": [
+      {
+        "companyName": "Microsoft",
+        "companyId": "1035",
+        "companyUrl": "https://www.linkedin.com/company/microsoft/",
+        "title": "President",
+        "startDateReported": {
+          "year": 2015,
+          "month": 9
+        },
+        "endDateReported": null
+      },
+      {
+        "companyName": "Netflix",
+        "companyId": "165158",
+        "companyUrl": "https://www.linkedin.com/company/netflix/",
+        "title": "Member of the Board of Directors",
+        "startDateReported": {
+          "year": 2015,
+          "month": 6
+        },
+        "endDateReported": null
+      }
+    ],
+    "currentHeadline": "Vice Chair and President at Microsoft Corporation",
+    "profileReportedRoleStart": {
+      "year": 2015,
+      "month": 9
+    },
+    "reportedEndDate": null,
+    "observedBetweenStart": "2026-12-03T14:53:40.524Z",
+    "observedBetweenEnd": "2026-12-03T14:54:17.830Z",
+    "detectedAt": "2026-12-03T14:54:17.830Z",
+    "previousCheckAt": "2026-12-03T14:53:40.524Z",
+    "evidence": [
+      "current_role_set_unchanged"
+    ],
+    "statusReason": "no_change",
+    "dataCompleteness": "sufficient",
+    "charged": true,
+    "provider": "harvestapi"
+  },
+  {
+    "rowType": "contact_role_change",
+    "eventId": "c95a0d4ce6907f69c20c9a9ec98af98e",
+    "trackerKey": "readme-screenshot-v2",
+    "eventType": "PROFILE_UNAVAILABLE",
+    "confidence": null,
+    "isConfirmedChange": false,
+    "humanReviewRequired": false,
+    "profileUrl": "https://www.linkedin.com/in/reidhoffman/",
+    "publicIdentifier": "reidhoffman",
+    "profileId": "ACoAAAAABL0B3SGhqeNX998wiOuk_8hYA6ojLwg",
+    "previousCompany": null,
+    "previousCompanyId": null,
+    "previousCompanyUrl": null,
+    "previousTitle": null,
+    "currentCompany": null,
+    "currentCompanyId": null,
+    "currentCompanyUrl": null,
+    "currentTitle": null,
+    "previousRoles": [],
+    "currentRoles": [],
+    "currentHeadline": null,
+    "profileReportedRoleStart": null,
+    "reportedEndDate": null,
+    "observedBetweenStart": null,
+    "observedBetweenEnd": null,
+    "detectedAt": "2026-12-03T14:54:18.429Z",
+    "previousCheckAt": null,
+    "evidence": [
+      "previous_snapshot_preserved"
+    ],
+    "statusReason": "current_roles_may_be_truncated",
+    "dataCompleteness": "partial",
+    "charged": false,
+    "provider": "harvestapi"
+  },
+  {
+    "rowType": "contact_role_change",
+    "eventId": "e49e08a43dcb6e65d8ad26facb8f00e8",
+    "trackerKey": "readme-screenshot-v2",
+    "eventType": "UNCHANGED",
+    "confidence": "HIGH",
+    "isConfirmedChange": false,
+    "humanReviewRequired": false,
+    "profileUrl": "https://www.linkedin.com/in/ryanroslansky/",
+    "publicIdentifier": "ryanroslansky",
+    "profileId": "ACoAAAAKXBwBikfbNJww68eYvcu2dqDYJhHbp4g",
+    "previousCompany": "Microsoft",
+    "previousCompanyId": "1035",
+    "previousCompanyUrl": "https://www.linkedin.com/company/microsoft/",
+    "previousTitle": "Executive Vice President",
+    "currentCompany": "Microsoft",
+    "currentCompanyId": "1035",
+    "currentCompanyUrl": "https://www.linkedin.com/company/microsoft/",
+    "currentTitle": "Executive Vice President",
+    "previousRoles": [
+      {
+        "companyName": "Microsoft",
+        "companyId": "1035",
+        "companyUrl": "https://www.linkedin.com/company/microsoft/",
+        "title": "Executive Vice President",
+        "startDateReported": {
+          "year": 2025,
+          "month": 4
+        },
+        "endDateReported": null
+      },
+      {
+        "companyName": "The Paley Center for Media",
+        "companyId": "47009",
+        "companyUrl": "https://www.linkedin.com/company/the-paley-center-for-media/",
+        "title": "Member Board of Trustees",
+        "startDateReported": {
+          "year": 2023,
+          "month": 5
+        },
+        "endDateReported": null
+      }
+    ],
+    "currentRoles": [
+      {
+        "companyName": "Microsoft",
+        "companyId": "1035",
+        "companyUrl": "https://www.linkedin.com/company/microsoft/",
+        "title": "Executive Vice President",
+        "startDateReported": {
+          "year": 2025,
+          "month": 4
+        },
+        "endDateReported": null
+      },
+      {
+        "companyName": "The Paley Center for Media",
+        "companyId": "47009",
+        "companyUrl": "https://www.linkedin.com/company/the-paley-center-for-media/",
+        "title": "Member Board of Trustees",
+        "startDateReported": {
+          "year": 2023,
+          "month": 5
+        },
+        "endDateReported": null
+      }
+    ],
+    "currentHeadline": "Former CEO of LinkedIn, EVP Microsoft",
+    "profileReportedRoleStart": {
+      "year": 2025,
+      "month": 4
+    },
+    "reportedEndDate": null,
+    "observedBetweenStart": "2026-12-03T14:53:40.722Z",
+    "observedBetweenEnd": "2026-12-03T14:54:17.947Z",
+    "detectedAt": "2026-12-03T14:54:17.947Z",
+    "previousCheckAt": "2026-12-03T14:53:40.722Z",
+    "evidence": [
+      "current_role_set_unchanged"
+    ],
+    "statusReason": "no_change",
+    "dataCompleteness": "sufficient",
+    "charged": true,
+    "provider": "harvestapi"
+  }
+]
